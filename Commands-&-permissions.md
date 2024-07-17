@@ -10,7 +10,7 @@ All groups have their own permission (two groups cannot have the same permission
 | Bypass command blocker | tchat.bypass.command_blocker.command, tchat.admin |
 | Bypass command tab blocker | tchat.bypass.command_blocker.tab, tchat.admin |
 | Bypass banned words | tchat.bypass.banned_words, tchata.admin |
-| ChatColor | [Permissions](https://github.com/TectHost/TChat/wiki/Commands-%26-permissions#chatcolor) |
+| ChatColor | tchat.color.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/Commands-%26-permissions#chatcolor) |
 
 # ChatColor
 
