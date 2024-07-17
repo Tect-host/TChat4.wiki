@@ -7,3 +7,32 @@ All groups have their own permission (two groups cannot have the same permission
 |---	|---	|
 |   /chat version	|  tchat.admin 	|
 |   /chat reload	|  tchat.admin 	|
+| Bypass command blocker | tchat.bypass.command_blocker.command, tchat.admin |
+| Bypass command tab blocker | tchat.bypass.command_blocker.tab, tchat.admin |
+| Bypass banned words | tchat.bypass.banned_words, tchata.admin |
+| ChatColor | [Permissions](https://github.com/TectHost/TChat/wiki/Commands-%26-permissions#chatcolor) |
+
+# ChatColor
+
+|  Color | Permission  	|
+|---	|---	|
+| Black |  tchat.color.black |
+| Dark Blue |  tchat.color.dark_blue |
+| Dark Green |  tchat.color.dark_green |
+| Dark Aqua |  tchat.color.dark_aqua |
+| Dark Red |  tchat.color.dark_red |
+| Dark Purple |  tchat.color.dark_purple |
+| Gold |  tchat.color.gold |
+| Gray |  tchat.color.gray |
+| Dark Gray |  tchat.color.dark_gray |
+| Blue |  tchat.color.blue |
+| Green |  tchat.color.green |
+| Aqua |  tchat.color.aqua |
+| Red |  tchat.color.red |
+| Light Purple |  tchat.color.light_purple |
+| Yellow |  tchat.color.yellow |
+| White |  tchat.color.white |
+| Bold |  tchat.color.bold |
+| Strikethrough |  tchat.color.strikethrough |
+| Underline |  tchat.color.underline |
+| Italic |  tchat.color.italic |
