@@ -20,7 +20,7 @@ red: # <- Item
 ```
 
 # Default permissions
-[Read this]()
+[Read this](https://github.com/TectHost/TChat/wiki/ChatColor#important)
 
 |  Color | Permission  	|
 |---	|---	|
