@@ -4,4 +4,7 @@
 | ---- | ---- | ---- |
 | %tchat_prefix% | Displays the group prefix | &4&lOWNER |
 | %tchat_suffix% | Displays the group suffix | &a&lPRO |
-| %tchat_group% | Displays the group | admin |
+| %tchat_chatcolor% | Displays the color and format of the chatcolor | &2&l |
+| %tchat_chatcolor_color% | Displays the color of the chatcolor | &2 |
+| %tchat_group% | Displays the group | &l |
+| %tchat_chatcolor_format% | Displays format of the chatcolor | &l |
