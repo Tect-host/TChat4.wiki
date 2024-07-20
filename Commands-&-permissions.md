@@ -7,13 +7,14 @@ All groups have their own permission (two groups cannot have the same permission
 |---	|---	|
 |   /chat version	|  tchat.version, tchat.admin 	|
 |   /chat reload	|  tchat.reload, tchat.admin 	|
-| Bypass command blocker | tchat.bypass.command_blocker.command, tchat.admin |
-| Bypass command tab blocker | tchat.bypass.command_blocker.tab, tchat.admin |
+| Bypass command blocker | tchat.bypass.command_blocker.command (check config.yml), tchat.admin |
+| Bypass command tab blocker | tchat.bypass.command_blocker.tab (check config.yml), tchat.admin |
 | Bypass banned words | tchat.bypass.banned_words, tchat.admin |
 | Colors | tchat.color.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/Commands-%26-permissions#colors) |
 | ChatColor | tchat.chatcolor.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/ChatColor#default-permissions) |
 | Bypass anti advertising | tchat.bypass.advertising (check config.yml), tchat.admin |
 | Bypass anti cap | tchat.bypass.anticap, tchat.admin |
+| Channels | (check channel.yml), tchat.channel.all, tchat.admin |
 
 # Colors
 
