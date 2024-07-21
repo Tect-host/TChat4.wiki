@@ -8,3 +8,4 @@
 | %tchat_chatcolor_color% | Displays the color of the chatcolor | &2 |
 | %tchat_group% | Displays the group | &l |
 | %tchat_chatcolor_format% | Displays format of the chatcolor | &l |
+| %tchat_channel% | Displays the actual channel of the player | staffchat |
