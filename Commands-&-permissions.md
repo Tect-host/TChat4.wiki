@@ -15,6 +15,8 @@ All groups have their own permission (two groups cannot have the same permission
 | Bypass anti advertising | tchat.bypass.advertising (check config.yml), tchat.admin |
 | Bypass anti cap | tchat.bypass.anticap, tchat.admin |
 | Channels | (check channel.yml), tchat.channel.all, tchat.admin |
+| Bypass grammar cap | tchat.bypass.grammar.cap (check config.yml) |
+| Bypass grammar final dot | tchat.bypass.grammar.finaldot (check config.yml) |
 
 # Colors
 
