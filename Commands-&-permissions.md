@@ -17,6 +17,14 @@ All groups have their own permission (two groups cannot have the same permission
 | Channels | (check channel.yml), tchat.channel.all, tchat.admin |
 | Bypass grammar cap | tchat.bypass.grammar.cap (check config.yml) |
 | Bypass grammar final dot | tchat.bypass.grammar.finaldot (check config.yml) |
+| /msg | tchat.msg (check config.yml) |
+| /reply | tchat.reply (check config.yml) |
+| Bypass chat clear | tchat.bypass.chatclear |
+| Bypass anti bot | tchat.bypass.antibot (check config.yml)
+| /chatclear | tchat.admin.chatclear |
+| Bypass chat clear | tchat.bypass.chatclear |
+| /mutechat | tchat.admin.mutechat |
+| Bypass mute chat | tchat.bypass.mutechat |
 
 # Colors
 
