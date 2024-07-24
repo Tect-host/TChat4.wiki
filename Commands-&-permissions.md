@@ -25,6 +25,11 @@ All groups have their own permission (two groups cannot have the same permission
 | Bypass chat clear | tchat.bypass.chatclear |
 | /mutechat | tchat.admin.mutechat |
 | Bypass mute chat | tchat.bypass.mutechat |
+| SocialSpy | tchat.social-spy, tchat.admin |
+| /broadcast | tchat.admin.broadcast, tchat.admin |
+| /ignore | tchat.ignore, tchat.admin |
+| /ping | tchat.ping, tchat.admin |
+| Custom Command | tchat.customcommand.(command) |
 
 # Colors
 
