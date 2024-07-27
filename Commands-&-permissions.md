@@ -30,6 +30,9 @@ All groups have their own permission (two groups cannot have the same permission
 | /ignore | tchat.ignore, tchat.admin |
 | /ping | tchat.ping, tchat.admin |
 | Custom Command | tchat.customcommand.(command) |
+| /warning | tchat.admin.warning, tchat.admin |
+| /poll vote | tchat.poll.vote, tchat.admin |
+| /poll create | tchat.poll.create, tchat.admin |
 
 # Colors
 
