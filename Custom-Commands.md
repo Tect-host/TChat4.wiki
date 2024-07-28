@@ -4,6 +4,7 @@ All messages in chat or titles, etc... are supported with & colors, HEX (&#) col
 # Tags
 ## [MESSAGE]
 Send a message to the player
+
 Example:
 ```
 - "[MESSAGE] &aThis a test &#c03afem&#af31fae&#9e28f5s&#8e1ff1s&#7d15eda&#6c0ce8g&#5b03e4e for %player_name%" 
@@ -11,6 +12,7 @@ Example:
 
 ## [TITLE]
 Send a title and subtitle to the player
+
 Example:
 ```
 - "[TITLE] Title:subtitle"
@@ -18,6 +20,7 @@ Example:
 
 ## [PLAYER_COMMAND]
 Execute a command as a player
+
 Example:
 ```
 - "[PLAYER_COMMAND] warp survival"
@@ -25,6 +28,7 @@ Example:
 
 ## [CONSOLE_COMMAND]
 Execute a command as a console
+
 Example:
 ```
 - "[CONSOLE_COMMAND] kill {player}"
@@ -32,6 +36,7 @@ Example:
 
 ## [SOUND]
 Plays a sound when executing the command
+
 Example:
 ```
 - "[SOUND] AMBIENT_CRIMSON_FOREST_MOOD"
@@ -39,6 +44,7 @@ Example:
 
 ## [PARTICLE]
 Executes a particle at the player's coordinates when executing the command
+
 Example:
 ```
 - "[PARTICLE] CHERRY_LEAVES"
@@ -46,6 +52,7 @@ Example:
 
 ## [TELEPORT]
 Teleports the player to a specific coordinate when executing the command
+
 Example:
 ```
 - "[TELEPORT] world;54;70;23"
@@ -53,6 +60,7 @@ Example:
 
 ## [ACTION_BAR]
 Displays an action bar when executing the command
+
 Example:
 ```
 - "[ACTION_BAR] &bThis a test action bar!"
@@ -60,9 +68,13 @@ Example:
 
 ## [INVENTORY]
 Interacts with the player's inventory
+
 ADD - Add an item to the player's inventory
+
 REMOVE - Removes an item from player's inventory
+
 CHANGE- Checks to see if he has the first item and if he does, removes it and gives him the second item
+
 Example:
 ```
 - "[INVENTORY] ADD DIRT 1"
@@ -72,6 +84,7 @@ Example:
 
 ## [POTION_EFFECT]
 Interacts with player's potion effects (add/remove)
+
 Example:
 ```
 - "[POTION_EFFECT] ADD SPEED:240:2"
@@ -80,6 +93,7 @@ Example:
 
 ## [BUNGEECORD]
 Moves a server from the bungeecord to the player when executing a command
+
 Example:
 ```
 - "[BUNGEECORD] lobby"
@@ -87,6 +101,7 @@ Example:
 
 ## [CLICK_ACTION]
 Send a message with action on click (Text Component)
+
 Example:
 ```
 - "[CLICK_ACTION] OPEN https://tect.host/ | Click here to go to tect.host
