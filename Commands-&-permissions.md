@@ -33,6 +33,20 @@ All groups have their own permission (two groups cannot have the same permission
 | /warning | tchat.admin.warning, tchat.admin |
 | /poll vote | tchat.poll.vote, tchat.admin |
 | /poll create | tchat.poll.create, tchat.admin |
+| /rules | tchat.rules, tchat.admin |
+| /print | tchat.admin.print, tchat.admin |
+| /ignore list | tchat.ignore.list, tchat.admin |
+| /announcement | tchat.admin.announcement, tchat.admin |
+| /pl, /plugins | none |
+| /help | none |
+| /dc, /discord | none |
+| /yt, /youtube | none |
+| /tw, /twitter | none |
+| /ts3, /teamspeak | none |
+| /web, /website | none |
+| /fb, /facebook | none |
+| /tt, /tiktok | none |
+| /ig, /instagram | none |
 
 # Colors
 
