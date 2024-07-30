@@ -108,3 +108,6 @@ Example:
 - "[CLICK_ACTION] EXECUTE /msg %player% This is a test MSG from TChat by Tect.host | Click here to execute a test command
 - "[CLICK_ACTION] SUGGEST /spawn | Click here to get a suggested command
 ```
+
+## Conditionals
+[Click here](https://github.com/TectHost/TChat/wiki/Custom-Commands-Conditionals#comparators)
