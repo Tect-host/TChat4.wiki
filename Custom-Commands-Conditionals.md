@@ -1,14 +1,13 @@
-# Comparators
-| Comparator | Definition |
-| ---- | ---- |
-| < | Less than |
-| > | Greather than |
-| <= | Less or equal than |
-| >= | Greather or equal than |
-| == | Equals |
-| != | Not equals |
-| || | OR |
-| && | AND |
+| Comparator | Definition            |
+|------------|------------------------|
+| <          | Less than              |
+| >          | Greater than           |
+| <=         | Less or equal than     |
+| >=         | Greater or equal than  |
+| ==         | Equals                 |
+| !=         | Not equals             |
+| \|\|       | OR                     |
+| \&\&       | AND                    |
 
 # [IF]
 Indicates a comparison between two values
