@@ -7,6 +7,8 @@
 | >= | Greather or equal than |
 | == | Equals |
 | != | Not equals |
+| || | OR |
+| && | AND |
 
 # [IF]
 Indicates a comparison between two values
