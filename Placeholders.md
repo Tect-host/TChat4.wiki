@@ -9,3 +9,6 @@
 | %tchat_group% | Displays the group | &l |
 | %tchat_chatcolor_format% | Displays format of the chatcolor | &l |
 | %tchat_channel% | Displays the actual channel of the player | staffchat |
+| %tchat_xp% | Displays the xp of the player | 45 |
+| %tchat_level% | Displays the level of the player | 3 |
+| %tchat_chatgames_wins% | Displays the player's chatgames wins | 5 |
