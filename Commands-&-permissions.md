@@ -48,6 +48,7 @@ All groups have their own permission (two groups cannot have the same permission
 | /tt, /tiktok | none |
 | /ig, /instagram | none |
 | SignColor | tchat.signcolor, tchat.admin |
+| /plugin | tchat.admin.plugin | 
 
 # Colors
 
