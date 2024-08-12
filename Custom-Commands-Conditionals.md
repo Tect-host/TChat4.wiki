@@ -8,6 +8,7 @@
 | !=         | Not equals             |
 | \|\|       | OR                     |
 | \&\&       | AND                    |
+| =~         | Match                  |
 
 # [IF]
 Indicates a comparison between two values
