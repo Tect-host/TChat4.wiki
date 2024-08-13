@@ -6,6 +6,7 @@
 | %tchat_suffix% | Displays the group suffix | &a&lPRO |
 | %tchat_chatcolor% | Displays the color and format of the chatcolor | &2&l |
 | %tchat_chatcolor_color% | Displays the color of the chatcolor | &2 |
+| %tchat_chatcolor_format% | Displays the format of the chatcolor | &l |
 | %tchat_group% | Displays the group | &l |
 | %tchat_chatcolor_format% | Displays format of the chatcolor | &l |
 | %tchat_channel% | Displays the actual channel of the player | staffchat |
