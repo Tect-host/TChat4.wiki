@@ -1,20 +1,36 @@
 # Info
-All messages in chat or titles, etc... are supported with & colors, HEX (&#) colors and PlaceholderAPI.
+All messages in chat or titles, etc... are supported with & colors, HEX (&#rrggbb) colors and PlaceholderAPI.
 
 # Tags
 ## [MESSAGE]
 Send a message to the player
 
 Example:
-```
+```yaml
 - "[MESSAGE] &aThis a test &#c03afem&#af31fae&#9e28f5s&#8e1ff1s&#7d15eda&#6c0ce8g&#5b03e4e for %player_name%" 
+```
+
+## [GLOBAL]
+Sends a message without format to all players
+
+Example:
+```yaml
+- "[GLOBAL] This is a global message"
+```
+
+## [BROADCAST]
+Sends a TChat broadcast to all players
+
+Example:
+```yaml
+- "[BROADCAST] This is a broadcast message with the TChat format"
 ```
 
 ## [TITLE]
 Send a title and subtitle to the player
 
 Example:
-```
+```yaml
 - "[TITLE] Title:subtitle"
 ```
 
@@ -22,7 +38,7 @@ Example:
 Execute a command as a player
 
 Example:
-```
+```yaml
 - "[PLAYER_COMMAND] warp survival"
 ```
 
@@ -30,7 +46,7 @@ Example:
 Execute a command as a console
 
 Example:
-```
+```yaml
 - "[CONSOLE_COMMAND] kill {player}"
 ```
 
@@ -38,7 +54,7 @@ Example:
 Plays a sound when executing the command
 
 Example:
-```
+```yaml
 - "[SOUND] AMBIENT_CRIMSON_FOREST_MOOD"
 ```
 
@@ -46,7 +62,7 @@ Example:
 Executes a particle at the player's coordinates when executing the command
 
 Example:
-```
+```yaml
 - "[PARTICLE] CHERRY_LEAVES"
 ```
 
@@ -54,7 +70,7 @@ Example:
 Teleports the player to a specific coordinate when executing the command
 
 Example:
-```
+```yaml
 - "[TELEPORT] world;54;70;23"
 ```
 
@@ -62,7 +78,7 @@ Example:
 Displays an action bar when executing the command
 
 Example:
-```
+```yaml
 - "[ACTION_BAR] &bThis a test action bar!"
 ```
 
@@ -76,7 +92,7 @@ REMOVE - Removes an item from player's inventory
 CHANGE- Checks to see if he has the first item and if he does, removes it and gives him the second item
 
 Example:
-```
+```yaml
 - "[INVENTORY] ADD DIRT 1"
 - "[INVENTORY] REMOVE APPLE 1"
 - "[INVENTORY] CHANGE DIRT 1 GRASS_BLOCK 1"
@@ -86,7 +102,7 @@ Example:
 Interacts with player's potion effects (add/remove)
 
 Example:
-```
+```yaml
 - "[POTION_EFFECT] ADD SPEED:240:2"
 ```
 (240 = time in seconds | 2 = effect level)
@@ -95,7 +111,7 @@ Example:
 Moves a server from the bungeecord to the player when executing a command
 
 Example:
-```
+```yaml
 - "[BUNGEECORD] lobby"
 ```
 
@@ -103,11 +119,26 @@ Example:
 Send a message with action on click (Text Component)
 
 Example:
-```
+```yaml
 - "[CLICK_ACTION] OPEN https://tect.host/ | Click here to go to tect.host
 - "[CLICK_ACTION] EXECUTE /msg %player% This is a test MSG from TChat by Tect.host | Click here to execute a test command
 - "[CLICK_ACTION] SUGGEST /spawn | Click here to get a suggested command
 ```
 
+## [CHATCOLOR]
+Sets the color or format of the executing player
+
+COLOR - Sets the color in chatcolor
+FORMAT - Sets the format in chatcolor
+
+Example:
+```yaml
+- "[CHATCOLOR] COLOR &2"
+- "[CHATCOLOR] FORMAT &l"
+```
+
 ## Conditionals
 [Click here](https://github.com/TectHost/TChat/wiki/Custom-Commands-Conditionals#comparators)
+
+## Loops
+[Click here](https://github.com/TectHost/TChat/wiki/Custom-Commands-Loops#for)
