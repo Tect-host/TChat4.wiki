@@ -53,6 +53,11 @@ All groups have their own permission (two groups cannot have the same permission
 | Receive HelpOp messages | tchat.admin.helpop, tchat.admin |
 | /bannedcommands | tchat.admin.bannedcommands, tchat.admin |
 | /showitem | tchat.showitem |
+| /list | tchat.admin.player |
+| /calculator | tchat.admin.calculator |
+| /chatcolor (color) | tchat.chatcolor.command.(color code, example: &2) |
+| /player | tchat.player, tchat.admin, tchat.admin.player |
+| /server | tchat.admin, tchat.admin.server |
 
 # Colors
 
