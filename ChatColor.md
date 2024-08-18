@@ -44,3 +44,28 @@ red: # <- Item
 | Strikethrough |  tchat.chatcolor.strikethrough |
 | Underline |  tchat.chatcolor.underline |
 | Italic |  tchat.chatcolor.italic |
+
+# Permissions (ChatColor command)
+|  Color | Permission  	|
+|---	|---	|
+| HEX | tchat.chatcolor.command.hex |
+| Black |  tchat.chatcolor.command.black |
+| Dark Blue |  tchat.chatcolor.command.dark_blue |
+| Dark Green |  tchat.chatcolor.command.dark_green |
+| Dark Aqua |  tchat.chatcolor.command.dark_aqua |
+| Dark Red |  tchat.chatcolor.command.dark_red |
+| Dark Purple |  tchat.chatcolor.command.dark_purple |
+| Gold |  tchat.chatcolor.command.gold |
+| Gray |  tchat.chatcolor.command.gray |
+| Dark Gray |  tchat.chatcolor.command.dark_gray |
+| Blue |  tchat.chatcolor.command.blue |
+| Green |  tchat.chatcolor.command.green |
+| Aqua |  tchat.chatcolor.command.aqua |
+| Red |  tchat.chatcolor.command.red |
+| Light Purple |  tchat.chatcolor.command.light_purple |
+| Yellow |  tchat.chatcolor.command.yellow |
+| White |  tchat.chatcolor.command.white |
+| Bold |  tchat.chatcolor.command.bold |
+| Strikethrough |  tchat.chatcolor.command.strikethrough |
+| Underline |  tchat.chatcolor.command.underline |
+| Italic |  tchat.chatcolor.command.italic |
