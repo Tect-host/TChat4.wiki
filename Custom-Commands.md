@@ -137,6 +137,16 @@ Example:
 - "[CHATCOLOR] FORMAT &l"
 ```
 
+## [SLEEP]
+Wait a specified number of seconds, ticks or ms before proceeding with actions
+
+Example:
+```yaml
+- "[SLEEP] 5s"
+- "[SLEEP] 100t"
+- "[SLEEP] 5000ms"
+```
+
 ## Conditionals
 [Click here](https://github.com/TectHost/TChat/wiki/Custom-Commands-Conditionals#comparators)
 
