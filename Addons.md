@@ -1,5 +1,5 @@
 # TChatAutoUpdater
 
-[Source]()
+[Source](https://github.com/TectHost/TChatAutoUpdater)
 
-[Releases]()
+[Releases](https://github.com/TectHost/TChatAutoUpdater/releases)
