@@ -62,6 +62,8 @@ All groups have their own permission (two groups cannot have the same permission
 | [item] chat placeholder | tchat.admin, tchat.placeholder.item |
 | Bypass PerWorldChat | tchat.bypass.pwc, tchat.admin |
 | Bypass Chat Bridge | tchat.bypass.bridge, tchat.admin |
+| /socialspy | tchat.admin.command.social-spy, tchat.admin |
+| /commandtimer | tchat.admin.commandtimer, tchat.admin |
 
 # Colors
 
