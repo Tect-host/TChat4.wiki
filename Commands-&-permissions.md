@@ -69,23 +69,24 @@ All groups have their own permission (two groups cannot have the same permission
 
 |  Color | Permission  	|
 |---	|---	|
-| Black |  tchat.color.black |
-| Dark Blue |  tchat.color.dark_blue |
-| Dark Green |  tchat.color.dark_green |
-| Dark Aqua |  tchat.color.dark_aqua |
-| Dark Red |  tchat.color.dark_red |
-| Dark Purple |  tchat.color.dark_purple |
-| Gold |  tchat.color.gold |
-| Gray |  tchat.color.gray |
-| Dark Gray |  tchat.color.dark_gray |
-| Blue |  tchat.color.blue |
-| Green |  tchat.color.green |
-| Aqua |  tchat.color.aqua |
-| Red |  tchat.color.red |
-| Light Purple |  tchat.color.light_purple |
-| Yellow |  tchat.color.yellow |
-| White |  tchat.color.white |
-| Bold |  tchat.color.bold |
-| Strikethrough |  tchat.color.strikethrough |
-| Underline |  tchat.color.underline |
-| Italic |  tchat.color.italic |
+| All | tchat.color.all |
+| Black |  tchat.color.0 |
+| Dark Blue |  tchat.color.1 |
+| Dark Green |  tchat.color.2 |
+| Dark Aqua |  tchat.color.3 |
+| Dark Red |  tchat.color.4 |
+| Dark Purple |  tchat.color.5 |
+| Gold |  tchat.color.6 |
+| Gray |  tchat.color.7 |
+| Dark Gray |  tchat.color.8 |
+| Blue |  tchat.color.9 |
+| Green |  tchat.color.a |
+| Aqua |  tchat.color.b |
+| Red |  tchat.color.c |
+| Pink |  tchat.color.d  |
+| Yellow |  tchat.color.e |
+| White |  tchat.color.f |
+| Bold |  tchat.color.l |
+| Strikethrough |  tchat.color.m |
+| Underline |  tchat.color.n |
+| Italic |  tchat.color.o |
