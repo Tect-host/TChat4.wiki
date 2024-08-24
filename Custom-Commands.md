@@ -147,6 +147,26 @@ Example:
 - "[SLEEP] 5000ms"
 ```
 
+## [XP]
+Adds a removes an amount of XP from chat levels
+
+Example:
+```yaml
+- "[XP] ADD 5"
+- "[XP] REMOVE 10"
+- "[XP] SET 90"
+```
+
+## [LEVEL]
+Adds a removes an amount of level from chat levels
+
+Example:
+```yaml
+- "[LEVEL] ADD 5"
+- "[LEVEL] REMOVE 10"
+- "[LEVEL] SET 90"
+```
+
 ## Conditionals
 [Click here](https://github.com/TectHost/TChat/wiki/Custom-Commands-Conditionals#comparators)
 
