@@ -64,6 +64,8 @@ All groups have their own permission (two groups cannot have the same permission
 | Bypass Chat Bridge | tchat.bypass.bridge, tchat.admin |
 | /socialspy | tchat.admin.command.social-spy, tchat.admin |
 | /commandtimer | tchat.admin.commandtimer, tchat.admin |
+| /seen | tchat.seen, tchat.admin.command.seen, tchat.admin |
+| /nick | tchat.nick, tchat.admin |
 
 # Colors
 
