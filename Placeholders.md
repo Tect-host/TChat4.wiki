@@ -15,3 +15,4 @@
 | %tchat_chatgames_wins% | Displays the player's chatgames wins | 5 |
 | %tchat_ping% | Displays the ping color and ping of the player | 20 |
 | %tchat_ping_color% | Displays only the ping color | &#C03AFE |
+| %tchat_nick% | Displays the nick | Notch |
