@@ -5,31 +5,27 @@ All groups have their own permission (two groups cannot have the same permission
 
 |  Interaction 	| Permission  	|
 |---	|---	|
-|   /chat version	|  tchat.version, tchat.admin 	|
-|   /chat reload	|  tchat.reload, tchat.admin 	|
+| Bypass chat radius | tchat.bypass.chat-radius |
 | Bypass command blocker | tchat.bypass.command_blocker.command (check config.yml), tchat.admin |
 | Bypass command tab blocker | tchat.bypass.command_blocker.tab (check config.yml), tchat.admin |
 | Bypass banned words | tchat.bypass.banned_words, tchat.admin |
-| Colors | tchat.color.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/Commands-%26-permissions#colors) |
-| ChatColor | tchat.chatcolor.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/ChatColor#default-permissions) |
 | Bypass anti advertising | tchat.bypass.advertising (check config.yml), tchat.admin |
 | Bypass anti cap | tchat.bypass.anticap, tchat.admin |
-| Channels | (check channel.yml), tchat.channel.all, tchat.admin |
+| Bypass PerWorldChat | tchat.bypass.pwc, tchat.admin |
+| Bypass Chat Bridge | tchat.bypass.bridge, tchat.admin |
 | Bypass grammar cap | tchat.bypass.grammar.cap (check config.yml) |
 | Bypass grammar final dot | tchat.bypass.grammar.finaldot (check config.yml) |
+| Bypass chat clear | tchat.bypass.chatclear |
+| Bypass anti bot | tchat.bypass.antibot (check config.yml) |
+| Bypass chat clear | tchat.bypass.chatclear |
+| Bypass mute chat | tchat.bypass.mutechat |
 | /msg | tchat.msg (check config.yml) |
 | /reply | tchat.reply (check config.yml) |
-| Bypass chat clear | tchat.bypass.chatclear |
-| Bypass anti bot | tchat.bypass.antibot (check config.yml)
 | /chatclear | tchat.admin.chatclear |
-| Bypass chat clear | tchat.bypass.chatclear |
 | /mutechat | tchat.admin.mutechat |
-| Bypass mute chat | tchat.bypass.mutechat |
-| SocialSpy | tchat.social-spy, tchat.admin |
 | /broadcast | tchat.admin.broadcast, tchat.admin |
 | /ignore | tchat.ignore, tchat.admin |
 | /ping | tchat.ping, tchat.admin |
-| Custom Command | tchat.customcommand.(command) |
 | /warning | tchat.admin.warning, tchat.admin |
 | /poll vote | tchat.poll.vote, tchat.admin |
 | /poll create | tchat.poll.create, tchat.admin |
@@ -47,10 +43,8 @@ All groups have their own permission (two groups cannot have the same permission
 | /fb, /facebook | none |
 | /tt, /tiktok | none |
 | /ig, /instagram | none |
-| SignColor | tchat.signcolor, tchat.admin |
 | /plugin | tchat.admin.plugin, tchat.admin |
 | /helpop | tchat.helpop, tchat.admin |
-| Receive HelpOp messages | tchat.admin.helpop, tchat.admin |
 | /bannedcommands | tchat.admin.bannedcommands, tchat.admin |
 | /showitem | tchat.showitem |
 | /list | tchat.admin.list |
@@ -58,14 +52,24 @@ All groups have their own permission (two groups cannot have the same permission
 | /chatcolor (color) | tchat.chatcolor.command.(color code, example: &2) |
 | /player | tchat.player, tchat.admin, tchat.admin.player |
 | /server | tchat.admin, tchat.admin.server |
-| [coords] chat placeholder | tchat.admin, tchat.placeholder.coords |
-| [item] chat placeholder | tchat.admin, tchat.placeholder.item |
-| Bypass PerWorldChat | tchat.bypass.pwc, tchat.admin |
-| Bypass Chat Bridge | tchat.bypass.bridge, tchat.admin |
 | /socialspy | tchat.admin.command.social-spy, tchat.admin |
 | /commandtimer | tchat.admin.commandtimer, tchat.admin |
 | /seen | tchat.seen, tchat.admin.command.seen, tchat.admin |
 | /nick | tchat.nick, tchat.admin |
+| /stafflist | tchat.command.stafflist, tchat.admin |
+| /realname | tchat.realname, tchat.admin |
+|   /chat version	|  tchat.version, tchat.admin 	|
+|   /chat reload	|  tchat.reload, tchat.admin 	|
+| Colors | tchat.color.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/Commands-%26-permissions#colors) |
+| ChatColor | tchat.chatcolor.all, tchat.admin, [Permissions](https://github.com/TectHost/TChat/wiki/ChatColor#default-permissions) |
+| Appear in stafflist | tchat.staff, tchat.admin |
+| SignColor | tchat.signcolor, tchat.admin |
+| SocialSpy | tchat.social-spy, tchat.admin |
+| Custom Command | tchat.customcommand.(command) |
+| Channels | (check channel.yml), tchat.channel.all, tchat.admin |
+| Receive HelpOp messages | tchat.admin.helpop, tchat.admin |
+| [coords] chat placeholder | tchat.admin, tchat.placeholder.coords |
+| [item] chat placeholder | tchat.admin, tchat.placeholder.item |
 
 # Colors
 
