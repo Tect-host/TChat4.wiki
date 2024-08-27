@@ -16,3 +16,5 @@
 | %tchat_ping% | Displays the ping color and ping of the player | 20 |
 | %tchat_ping_color% | Displays only the ping color | &#C03AFE |
 | %tchat_nick% | Displays the nick | Notch |
+| %tchat_staff_number% | Displays the number of staffs | 3 |
+| %tchat_staff_list% | Displays the staff list | TectHost, Notch |
