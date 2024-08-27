@@ -26,6 +26,14 @@ Example:
 - "[BROADCAST] This is a broadcast message with the TChat format"
 ```
 
+## [WARNING]
+Sends a TChat warning to all players
+
+Example:
+```yaml
+- "[WARNING] This is a warning message with the TChat format"
+```
+
 ## [TITLE]
 Send a title and subtitle to the player
 
