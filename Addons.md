@@ -1,6 +1,1 @@
-# TChatAutoUpdater
-Check TChat files for updates
-
-[Source](https://github.com/TectHost/TChatAutoUpdater)
-
-[Releases](https://github.com/TectHost/TChatAutoUpdater/releases)
+Moved, check the new [wiki](https://tchat.tect.host/general/addons)
